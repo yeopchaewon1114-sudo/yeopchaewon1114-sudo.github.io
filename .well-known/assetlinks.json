@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tw.albumcard.app",
+      "sha256_cert_fingerprints": [
+        "3D:FD:64:F3:31:5E:A6:11:67:E6:38:9C:C7:EF:DC:E3:D5:8D:27:42:5B:CD:7C:A2:52:B0:37:C4:61:A2:A0:B9"
+      ]
+    }
+  }
+]
